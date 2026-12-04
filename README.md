@@ -151,7 +151,13 @@ The trained recommendation model, TF-IDF vectorizer, numerical scalar, cleaned m
 The final processed dataset and feature matrix produced the following results:
 
 | Parameter | Result |
+| --- | ---: |
 | Movies processes | 141,687 |
+| TF-IDF textual features | 50,000|
+| Numerical features | 3 |
+| Combined features | 50,003 |
+| Average similarity score | 0.6689 |
+| Recommendations evaluated | 100 |
      
 
 
