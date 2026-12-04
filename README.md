@@ -5,3 +5,8 @@ Movies are one of the most popular forms of entertainment, but finding a movie t
 To make this process easier, I developed a Content-Based Movie Recommendation System Using Machine Learning & NLP.
 The main idea behind this project is to recommend movies based on their content and characteristics. The system analyses information such as movie genres, directors, writers, language, ratings and critics reviews to identify movies that are similar to a selected movie.
 For example, when a user enters a movie name such as Oppenheimer, the system finds and recommends other movies with similar content.
+
+## Problem Statement
+With a large number of movies available, users may find it difficult as well as time-consuming to discover movies that match their interests.
+
+Manually searching through different movie titles does not always provide relevant suggestions.
