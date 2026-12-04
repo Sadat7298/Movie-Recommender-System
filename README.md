@@ -43,12 +43,33 @@ This dataset contains movie reviews information, including:
   
   The datasets were cleaned and preprocessed before being combined using the movie ID as the common identifier.
 
-  ## Technologies and Libraries Used
+## Technologies and Libraries Used
   - **Python:** Main programming language.
   - **Jupyter Notebook:** Development & Execution environment.
   - **Pandas:** Data manipulation & analysis.
   - **NumPy:** Numerical operations.
   - **Matplotlib & Seaborn:** Data visualization.
+  - **Scikit-learn:** Machine learning, TF-IDF, feature scaling & NearestNeighbors.
+  - **Python regular expressions:** Text cleaning and preprocessing.
+  - **Scipy:** Combining sparse feature matrices.
+  - **Joblib:** Saving and loading the trained model.
+
+## Project Implementation & Workflow
+## 1. Data Loading
+The two Rotten Tomatoes datasets were imported into Jupyter Notebook using Pandas. The datasets were examined to understand their structure and available information.
+## 2. Exploratory Data Analysis (EDA)
+Exploratory Data Analysis was performed to understand the datasets. This included checking:
+
+- Dataset dimensions
+- Column names & data types
+- Missing values
+- Duplicate records
+- Statistical summaries
+
+Visualizations were also created to understand audience score distributions, common genre entries and review sentiment distributions.  
+
+     
+  - 
 
 
 
