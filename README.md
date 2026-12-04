@@ -40,6 +40,7 @@ This dataset contains movie reviews information, including:
 - Review text
 - Review creation date
 - Review sentiment
+  
   The datasets were integrated using the common movie ID.
 
 
