@@ -66,10 +66,35 @@ Exploratory Data Analysis was performed to understand the datasets. This include
 - Duplicate records
 - Statistical summaries
 
-Visualizations were also created to understand audience score distributions, common genre entries and review sentiment distributions.  
+Visualizations were also created to understand audience score distributions, common genre entries and review sentiment distributions.
+
+## 3. Data Cleaning & Preprocessing
+The datasets were cleaned to improve data quality. This included:
+
+- Removing duplicate records.
+- Handling missing movie IDs & movie titles.
+- Removing duplicate movie IDs while keeping the most complete movie record.
+- Removing duplicate review IDs.
+- Handling missing & empty review text.
+- Converting numerical columns into appropriate data types.
+- Converting release dates & review dates into datetime format.
+
+## 4. Data Integration
+The cleaned movie & review datasets were combined using the movie IDs. For each movie, up to five recent reviews were selected & combined into a single review text summary. Review counts & sentiment information were also calculated. 
+
+## 5. Natural Language Processing (NLP)
+Text pre-processing was performed on the movie review content. The cleaning process included:
+
+- Converting text into lowercase.
+- Removing URLs.
+- Removing HTML tags.
+- Removing punctuation & special characters.
+- Removing unnecessary numbers.
+- Removing extra spaces.
+The cleaned review text was then combined with other movie attributes to create a movie content profile.  
+
 
      
-  - 
 
 
 
