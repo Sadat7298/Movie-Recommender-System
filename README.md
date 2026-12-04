@@ -164,7 +164,7 @@ The final processed dataset and feature matrix produced the following results:
 ## How to Run the Project
 
 - Clone or download this repository.
-- Install the required libraries.
+- Install the required python libraries using pip install -r.
 - Place the two Rotten Tomatoes CSV datasets inside the Dataset folder.
 - Open Jupyter Notebook.
 - Open Content_Based_Movie_RS.ipynb.
