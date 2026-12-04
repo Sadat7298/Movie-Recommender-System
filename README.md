@@ -20,7 +20,7 @@ The purpose of this project is to develop a system that analyses movie informati
 - To develop a Machine Learning model for identifying similar movies.
 - To generate & evaluate the movie recommendations.
 
-## Dataset Description
+## Datasets Used
 Two Rotten Tomatoes datasets were used in this project:
 ## 1. Rotten Tomatoes Movies Dataset
 This dataset contains information about movies, including
@@ -41,7 +41,7 @@ This dataset contains movie reviews information, including:
 - Review creation date
 - Review sentiment
   
-  The datasets were integrated using the common movie ID.
+  The datasets were cleaned and preprocessed before being combined using the movie ID as the common identifier.
 
 
 
