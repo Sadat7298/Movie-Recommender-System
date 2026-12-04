@@ -7,6 +7,6 @@ The main idea behind this project is to recommend movies based on their content 
 For example, when a user enters a movie name such as Oppenheimer, the system finds and recommends other movies with similar content.
 
 ## Problem Statement
-With a large number of movies available, users may find it difficult as well as time-consuming to discover movies that match their interests.
+With a large number of movies available, users may find it difficult as well as time-consuming to discover movies that match their interests. Manually searching through different movie titles does not always provide relevant suggestions.
 
-Manually searching through different movie titles does not always provide relevant suggestions.
+The purpose of this project is to develop a system that analyses movie information and automatically recommends similar movies based on their content.
