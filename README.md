@@ -49,7 +49,7 @@ This dataset contains movie reviews information, including:
   - **Pandas:** Data manipulation & analysis.
   - **NumPy:** Numerical calculations.
   - **Matplotlib & Seaborn:** Data & statistical visualization.
-  - **Scikit-learn:** Machine learning, TF-IDF, feature scaling & NearestNeighbors.
+  - **Scikit-learn:** Machine learning & feature scaling.
   - **TF-IDF:** Text feature extraction
   - **NearestNeighbors:** Finding similar movies
   - **Python regular expressions:** Text cleaning and preprocessing.
