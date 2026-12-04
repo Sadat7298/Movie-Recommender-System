@@ -91,8 +91,29 @@ Text pre-processing was performed on the movie review content. The cleaning proc
 - Removing punctuation & special characters.
 - Removing unnecessary numbers.
 - Removing extra spaces.
+
 The cleaned review text was then combined with other movie attributes to create a movie content profile.  
 
+## 6. Feature Engineering
+Important textual & numerical features were selected.
+**Textual features:**
+
+- Genre
+- Director
+- Writer
+- Original language
+- Movie rating
+- Rating content
+- Distributor
+- Cleaned critics' reviews
+
+**Numerical features:**
+
+- Audience Score
+- Tomato Meter
+- Runtime Minutes
+
+Missing numerical values were handled using median imputation. Runtime was log-transformed, and MinMaxScaler was used to scale the numerical features between 0 and 1.
 
      
 
