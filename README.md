@@ -47,9 +47,11 @@ This dataset contains movie reviews information, including:
   - **Python:** Main programming language.
   - **Jupyter Notebook:** Development & Execution environment.
   - **Pandas:** Data manipulation & analysis.
-  - **NumPy:** Numerical operations.
-  - **Matplotlib & Seaborn:** Data visualization.
+  - **NumPy:** Numerical calculations.
+  - **Matplotlib & Seaborn:** Data & statistical visualization.
   - **Scikit-learn:** Machine learning, TF-IDF, feature scaling & NearestNeighbors.
+  - **TF-IDF:** Text feature extraction
+  - **NearestNeighbors:** Finding similar movies
   - **Python regular expressions:** Text cleaning and preprocessing.
   - **Scipy:** Combining sparse feature matrices.
   - **Joblib:** Saving and loading the trained model.
