@@ -96,6 +96,7 @@ The cleaned review text was then combined with other movie attributes to create 
 
 ## 6. Feature Engineering
 Important textual & numerical features were selected.
+
 **Textual features:**
 
 - Genre
