@@ -34,5 +34,13 @@ This dataset contains information about movies, including
 - Runtime
 - Release dates & distributer
 ## 2. Rotten Tomatoes Movie Reviews Dataset
+This dataset contains movie reviews information, including:
+- Movie ID
+- Review ID
+- Review text
+- Review creation date
+- Review sentiment
+  The datasets were integrated using the common movie ID.
+
 
 
