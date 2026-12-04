@@ -152,12 +152,24 @@ The final processed dataset and feature matrix produced the following results:
 
 | Parameter | Result |
 | --- | ---: |
-| Movies processes | 141,687 |
+| Total Movies processed | 141,687 |
 | TF-IDF textual features | 50,000|
 | Numerical features | 3 |
 | Combined features | 50,003 |
 | Average similarity score | 0.6689 |
-| Recommendations evaluated | 100 |
+|  Total Recommendations evaluated | 100 |
+
+## How to Run the Project
+
+- Clone or download this repository.
+- Install the required libraries.
+- Place the two Rotten Tomatoes CSV datasets inside the Dataset folder.
+- Open Jupyter Notebook.
+- Open Content_Based_Movie_RS.ipynb.
+- Run the notebook cells in sequence.
+
+
+
      
 
 
