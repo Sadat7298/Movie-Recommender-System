@@ -44,7 +44,11 @@ This dataset contains movie reviews information, including:
   The datasets were cleaned and preprocessed before being combined using the movie ID as the common identifier.
 
   ## Technologies and Libraries Used
-  - ##Python:** Main programming language
+  - **Python:** Main programming language.
+  - **Jupyter Notebook:** Development & Execution environment.
+  - **Pandas:** Data manipulation & analysis.
+  - **NumPy:** Numerical operations.
+  - **Matplotlib & Seaborn:** Data visualization.
 
 
 
