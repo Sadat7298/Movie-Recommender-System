@@ -121,6 +121,9 @@ TF-IDF(Term Frequency-Inverse Document Frequency) was used to convert textual mo
 
 This allowed the system to represent movie content in a format that could be processed by the machine learning algorithm.
 
+## 8. Building the Recommendation Model
+The textual TF-IDF features and scaled numerical features were combined into a single matrix feature. The NearestNeighbors algorithm was then implemented using cosine distance to identify movies with similar content.
+
      
 
 
