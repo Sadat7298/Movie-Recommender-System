@@ -12,3 +12,10 @@ With a large number of movies available, users may find it difficult as well as 
 The purpose of this project is to develop a system that analyses movie information and automatically recommends similar movies based on their content.
 
 ## Objectives
+To collect and explore movie information and movie review datasets.
+To perform data cleaning & data preprocessing.
+To apply NLP techniques to movie-related text.
+To extract important features using TF-IDF.
+To combine textual & numerical movie features.
+To develop a Machine Learning model for identifying similar movies.
+To generate & evaluate the movie recommendations.
