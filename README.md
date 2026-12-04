@@ -116,6 +116,11 @@ Important textual & numerical features were selected.
 
 Missing numerical values were handled using median imputation. Runtime was log-transformed, and MinMaxScaler was used to scale the numerical features between 0 and 1.
 
+## 7. TF-IDF Feature Extraction
+TF-IDF(Term Frequency-Inverse Document Frequency) was used to convert textual movie content into numerical representations. The vectorizer was configured with a maximum vocabulary size of 50,000 features and included both individual words and two-word phrases.
+
+This allowed the system to represent movie content in a format that could be processed by the machine learning algorithm.
+
      
 
 
