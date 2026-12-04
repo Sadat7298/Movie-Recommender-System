@@ -124,6 +124,18 @@ This allowed the system to represent movie content in a format that could be pro
 ## 8. Building the Recommendation Model
 The textual TF-IDF features and scaled numerical features were combined into a single matrix feature. The NearestNeighbors algorithm was then implemented using cosine distance to identify movies with similar content.
 
+## 9 Generating Movie Recommendations
+A recommendation function was developed to accept a movie title as input and identify similar movies from the dataset. The function returns movie details, including:
+
+- Movie title
+- Genre
+- Director
+- Audience score
+- Tomato Meter
+- Similarity score
+
+The system also avoids recommending the selected movie itself.
+
      
 
 
