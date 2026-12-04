@@ -43,5 +43,8 @@ This dataset contains movie reviews information, including:
   
   The datasets were cleaned and preprocessed before being combined using the movie ID as the common identifier.
 
+  ## Technologies and Libraries Used
+  - ##Python:** Main programming language
+
 
 
