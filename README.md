@@ -1,4 +1,4 @@
-# Content-Based Movie Recommendation System Using Machine Learning and Natural Language Processing
+# Content-Based Movie Recommendation System For Enhanced Movie Discovery
 
 ## About this Project
 Movies are one of the most popular forms of entertainment, but finding a movie that matches our interests can sometimes be difficult, especially when there are thousands of movies to choose from.
