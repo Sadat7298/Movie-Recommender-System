@@ -126,7 +126,7 @@ This allowed the system to represent movie content in a format that could be pro
 ## 8. Building the Recommendation Model
 The textual TF-IDF features and scaled numerical features were combined into a single matrix feature. The NearestNeighbors algorithm was then implemented using cosine distance to identify movies with similar content.
 
-## 9 Generating Movie Recommendations
+## 9. Generating Movie Recommendations
 A recommendation function was developed to accept a movie title as input and identify similar movies from the dataset. The function returns movie details, including:
 
 - Movie title
@@ -138,7 +138,7 @@ A recommendation function was developed to accept a movie title as input and ide
 
 The system also avoids recommending the selected movie itself.
 
-## 10 Model Evaluation & Visualization
+## 10. Model Evaluation & Visualization
 The recommendation system was tested using different movie titles. The evaluation included:
 
 - Average similarity score.
@@ -146,7 +146,7 @@ The recommendation system was tested using different movie titles. The evaluatio
 - Average recommendation diversity.
 - Visualization of movie similarity scores.
 
-## 11 Model saving & Verification
+## 11. Model saving & Verification
 The trained recommendation model, TF-IDF vectorizer, numerical scalar, cleaned movie dataset and combined feature matrix were saved using Joblib and Pandas. The saved components were subsequently loaded to verify that the model could be reused.
 
 ## Results & Project Statistics
